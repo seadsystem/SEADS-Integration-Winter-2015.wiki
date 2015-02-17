@@ -1,5 +1,5 @@
 ###Log in to databse
-bash```
+```bash
 postgres
 psql
 ```
