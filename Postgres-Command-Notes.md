@@ -30,5 +30,5 @@ SELECT * FROM [table] where [field] = [characteristic]
 
 ###Delete rows in table
 ```mysql
-DELETE FROM [table] where [field] = [characteristic]
+DELETE FROM [table] where [field] = [characteristic] and [another condition]
 ```
