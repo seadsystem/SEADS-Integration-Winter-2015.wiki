@@ -1,5 +1,9 @@
 ###Log in to databse
 ```bash
-su - postgres
+sudo su - postgres
 psql
+```
+###Show tables
+```mysql
+\l
 ```
