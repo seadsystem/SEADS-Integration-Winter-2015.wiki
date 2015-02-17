@@ -1,5 +1,5 @@
 ###Log in to databse
 ```bash
-postgres
+su - postgres
 psql
 ```
